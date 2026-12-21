@@ -1,0 +1,39 @@
+UJI BLACK-BOX folder '.'
+ID   Kategori     Status Input / hasil
+N01  Normal       LULUS  skenario A (4 laporan)
+N02  Normal       LULUS  skenario B (3 laporan)
+N03  Normal       LULUS  1 laporan tepat di posisi unit (R01)
+N04  Normal       LULUS  1 laporan mogok jalur B
+N05  Normal       LULUS  2 laporan di lokasi sama
+N06  Normal       LULUS  6 laporan, semua unit terpakai
+B01  Batas        LULUS  KM 0+000 (batas bawah)
+B02  Batas        LULUS  KM 40+000 (batas atas)
+B03  Batas        LULUS  KM 40+001 ditolak, lalu valid
+B04  Batas        LULUS  6 kecelakaan, hanya 3 unit cocok
+B05  Batas        LULUS  8 laporan (batas brute force)
+B06  Batas        LULUS  12 laporan (batas DFS)
+I01  Tidak valid  LULUS  kategori 'tabrakan', lalu valid
+I02  Tidak valid  LULUS  hanya dua bagian, lalu valid
+I03  Tidak valid  LULUS  KM negatif -5, lalu valid
+I04  Tidak valid  LULUS  baris kosong di awal, lalu valid
+I05  Tidak valid  LULUS  KM 'inf', lalu valid
+I06  Tidak valid  LULUS  KM '16+5' (meter 1 digit), lalu valid
+I07  Tidak valid  LULUS  jalur 'C', lalu valid
+F01  Format       LULUS  'kecelakaan 16+000 A'
+F02  Format       LULUS  'KECELAKAAN KM 16+500 b'
+F03  Format       LULUS  'mogok 22,5 A' (koma)
+F04  Format       LULUS  'mogok 22.5 A' (titik)
+F05  Format       LULUS  'gangguan 16 a' (KM bulat)
+F06  Format       LULUS  'mogok km22+500 A' (tanpa spasi)
+E01  Edge case    LULUS  katalog hanya derek, ada kecelakaan
+E02  Edge case    LULUS  unit di jalur lawan lebih dekat secara KM
+E03  Edge case    LULUS  laporan tepat di titik putar balik KM 24
+K01  Known-answer LULUS  skenario A, hitung manual = 3445
+K02  Known-answer LULUS  212 ke KM 30+000 B lewat 2 putar balik = 1830
+R01  Regression   LULUS  BUG-A: unit B KM 12 ke laporan B KM 14 (tidak boleh lawan arah)
+R02  Regression   LULUS  BUG-B: 2 kecelakaan, katalog 1 patroli
+R03  Regression   LULUS  BUG-C: KM 'inf' dan kategori 'tabrakan', lalu valid
+V01  Verifikasi   LULUS  200 skenario acak: biaya DFS = brute force = referensi
+V02  Verifikasi   LULUS  300 pasangan titik: jarak BFS = Dijkstra referensi
+
+RINGKASAN: 35 dari 35 test case LULUS, 0 GAGAL

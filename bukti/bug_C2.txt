@@ -1,0 +1,32 @@
+=== KATALOG UNIT PENANGANAN (data sintetis) ===
+Kode  Jenis         Posisi  Jalur
+211   patroli    KM 12+000      A
+212   patroli    KM 26+000      B
+G01   derek       KM 8+000      B
+G02   derek      KM 20+000      A
+G03   derek      KM 33+000      A
+R01   rescue     KM 16+000      B
+Titik putar balik: KM 0, 8, 16, 24, 32, 40
+
+Masukkan laporan kejadian, satu per baris: kategori KM jalur
+  kategori: kecelakaan / mogok / gangguan; contoh: kecelakaan 16+000 A
+  baris kosong = selesai
+
+Laporan 1: tabrakan 16+000 A
+Laporan 2: Traceback (most recent call last):
+  File "/home/claude/v2/versi_awal/../sesi.py", line 11, in <module>
+    runpy.run_path(prog, run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "tol_dfs.py", line 237, in <module>
+    main()
+    ~~~~^^
+  File "tol_dfs.py", line 229, in main
+    waktu, hasil_bfs = hitung_waktu(insiden)
+                       ~~~~~~~~~~~~^^^^^^^^^
+  File "tol_dfs.py", line 106, in hitung_waktu
+    if u[1] in KOMPATIBEL[ins[1]]:
+               ~~~~~~~~~~^^^^^^^^
+KeyError: 'tabrakan'

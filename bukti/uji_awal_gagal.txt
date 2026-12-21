@@ -1,0 +1,67 @@
+UJI BLACK-BOX folder 'versi_awal'
+ID   Kategori     Status Input / hasil
+N01  Normal       GAGAL  skenario A (4 laporan)
+      -> DFS: biaya 1620, harapan 3445
+      -> BF: biaya 1620, harapan 3445
+N02  Normal       GAGAL  skenario B (3 laporan)
+      -> DFS: biaya 1025, harapan 2235
+      -> BF: biaya 1025, harapan 2235
+N06  Normal       GAGAL  6 laporan, semua unit terpakai
+      -> DFS: biaya 2900, harapan 6805
+      -> BF: biaya 2900, harapan 6805
+B01  Batas        GAGAL  KM 0+000 (batas bawah)
+      -> DFS: biaya 1800, harapan 2415
+      -> BF: biaya 1800, harapan 2415
+B03  Batas        GAGAL  KM 40+001 ditolak, lalu valid
+      -> DFS: pesan tidak valid 0x (harapan 1x)
+      -> BF: pesan tidak valid 0x (harapan 1x)
+B04  Batas        GAGAL  6 kecelakaan, hanya 3 unit cocok
+      -> DFS: program berhenti: TypeError: 'NoneType' object is not iterable
+      -> BF: program berhenti: TypeError: 'NoneType' object is not iterable
+B05  Batas        GAGAL  8 laporan (batas brute force)
+      -> DFS: program berhenti: TypeError: 'NoneType' object is not iterable
+      -> BF: program berhenti: TypeError: 'NoneType' object is not iterable
+B06  Batas        GAGAL  12 laporan (batas DFS)
+      -> DFS: program berhenti: TypeError: 'NoneType' object is not iterable
+I01  Tidak valid  GAGAL  kategori 'tabrakan', lalu valid
+      -> DFS: program berhenti: KeyError: 'tabrakan'
+      -> BF: program berhenti: KeyError: 'tabrakan'
+I03  Tidak valid  GAGAL  KM negatif -5, lalu valid
+      -> DFS: program berhenti: KeyError: ('A', -50)
+      -> BF: program berhenti: KeyError: ('A', -50)
+I05  Tidak valid  GAGAL  KM 'inf', lalu valid
+      -> DFS: program berhenti: OverflowError: cannot convert float infinity to integer
+      -> BF: program berhenti: OverflowError: cannot convert float infinity to integer
+I06  Tidak valid  GAGAL  KM '16+5' (meter 1 digit), lalu valid
+      -> DFS: pesan tidak valid 0x (harapan 1x)
+      -> BF: pesan tidak valid 0x (harapan 1x)
+I07  Tidak valid  GAGAL  jalur 'C', lalu valid
+      -> DFS: program berhenti: KeyError: ('C', 160)
+      -> BF: program berhenti: KeyError: ('C', 160)
+F02  Format       GAGAL  'KECELAKAAN KM 16+500 b'
+      -> DFS: biaya 75, harapan 1425
+      -> BF: biaya 75, harapan 1425
+E01  Edge case    GAGAL  katalog hanya derek, ada kecelakaan
+      -> DFS: program berhenti: TypeError: 'NoneType' object is not iterable
+      -> BF: program berhenti: TypeError: 'NoneType' object is not iterable
+K01  Known-answer GAGAL  skenario A, hitung manual = 3445
+      -> DFS: biaya 1620, harapan 3445
+      -> BF: biaya 1620, harapan 3445
+K02  Known-answer GAGAL  212 ke KM 30+000 B lewat 2 putar balik = 1830
+      -> DFS: biaya 600, harapan 1830
+      -> BF: biaya 600, harapan 1830
+R01  Regression   GAGAL  BUG-A: unit B KM 12 ke laporan B KM 14 (tidak boleh lawan arah)
+      -> DFS: biaya 300, harapan 2130
+      -> BF: biaya 300, harapan 2130
+R02  Regression   GAGAL  BUG-B: 2 kecelakaan, katalog 1 patroli
+      -> DFS: program berhenti: TypeError: 'NoneType' object is not iterable
+      -> BF: program berhenti: TypeError: 'NoneType' object is not iterable
+R03  Regression   GAGAL  BUG-C: KM 'inf' dan kategori 'tabrakan', lalu valid
+      -> DFS: program berhenti: OverflowError: cannot convert float infinity to integer
+      -> BF: program berhenti: OverflowError: cannot convert float infinity to integer
+V01  Verifikasi   GAGAL  200 skenario acak: biaya DFS = brute force = referensi
+      -> 173 ketidakcocokan
+V02  Verifikasi   GAGAL  300 pasangan titik: jarak BFS = Dijkstra referensi
+      -> 194 ketidakcocokan
+
+RINGKASAN: 13 dari 35 test case LULUS, 22 GAGAL

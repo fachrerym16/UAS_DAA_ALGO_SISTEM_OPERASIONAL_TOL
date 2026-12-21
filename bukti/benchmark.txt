@@ -1,0 +1,23 @@
+Skenario acak (seed 2026): 500, 3 sampai 7 laporan, katalog standar 6 unit
+DFS sama dengan brute force   : 500 dari 500
+Solusi pertama DFS (unit terdekat tiap langkah) sudah optimal: 219 dari 500
+  bila tidak optimal, biayanya rata-rata 1.539 kali optimal, tertinggi 4.916
+
+BFS: graf 802 simpul, 812 sisi, satu kali BFS 0.13 ms
+
+Terhadap jumlah laporan n (6 unit), rata-rata 5 skenario
+  n  Simpul DFS    DFS ms   Kombinasi BF      BF ms
+  2          14      0.01             33       0.02
+  4          85      0.04           1098       0.50
+  6         412      0.15          38875      13.05
+  8        6817      1.88        1306301     402.71
+ 10       47577     12.56              -          -
+ 12      142452     37.31              -          -
+
+Terhadap jumlah unit m (6 laporan), rata-rata 5 skenario
+  m  Simpul DFS    DFS ms   Kombinasi BF      BF ms
+  3         150      0.05           1253       0.40
+  6         553      0.17          27825       9.59
+  9        2233      0.81         236778      95.46
+ 12        5778      1.83        1169462     555.66
+ 15        6478      2.12        5031664    2646.36

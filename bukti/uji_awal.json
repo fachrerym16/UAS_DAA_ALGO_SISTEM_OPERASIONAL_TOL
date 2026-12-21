@@ -1,0 +1,282 @@
+[
+ {
+  "id": "N01",
+  "kat": "Normal",
+  "input": "skenario A (4 laporan)",
+  "status": "GAGAL",
+  "actual": "DFS: biaya 1620, harapan 3445 ; BF: biaya 1620, harapan 3445",
+  "harap": 3445
+ },
+ {
+  "id": "N02",
+  "kat": "Normal",
+  "input": "skenario B (3 laporan)",
+  "status": "GAGAL",
+  "actual": "DFS: biaya 1025, harapan 2235 ; BF: biaya 1025, harapan 2235",
+  "harap": 2235
+ },
+ {
+  "id": "N03",
+  "kat": "Normal",
+  "input": "1 laporan tepat di posisi unit (R01)",
+  "status": "LULUS",
+  "actual": "DFS: biaya 0; unit R01 ; BF: biaya 0; unit R01",
+  "harap": 0
+ },
+ {
+  "id": "N04",
+  "kat": "Normal",
+  "input": "1 laporan mogok jalur B",
+  "status": "LULUS",
+  "actual": "DFS: biaya 100; unit G01 ; BF: biaya 100; unit G01",
+  "harap": 100
+ },
+ {
+  "id": "N05",
+  "kat": "Normal",
+  "input": "2 laporan di lokasi sama",
+  "status": "LULUS",
+  "actual": "DFS: biaya 410; unit G02,R01 ; BF: biaya 410; unit G02,R01",
+  "harap": 410
+ },
+ {
+  "id": "N06",
+  "kat": "Normal",
+  "input": "6 laporan, semua unit terpakai",
+  "status": "GAGAL",
+  "actual": "DFS: biaya 2900, harapan 6805 ; BF: biaya 2900, harapan 6805",
+  "harap": 6805
+ },
+ {
+  "id": "B01",
+  "kat": "Batas",
+  "input": "KM 0+000 (batas bawah)",
+  "status": "GAGAL",
+  "actual": "DFS: biaya 1800, harapan 2415 ; BF: biaya 1800, harapan 2415",
+  "harap": 2415
+ },
+ {
+  "id": "B02",
+  "kat": "Batas",
+  "input": "KM 40+000 (batas atas)",
+  "status": "LULUS",
+  "actual": "DFS: biaya 355; unit G03 ; BF: biaya 355; unit G03",
+  "harap": 355
+ },
+ {
+  "id": "B03",
+  "kat": "Batas",
+  "input": "KM 40+001 ditolak, lalu valid",
+  "status": "GAGAL",
+  "actual": "DFS: pesan tidak valid 0x (harapan 1x) ; BF: pesan tidak valid 0x (harapan 1x)",
+  "harap": 15
+ },
+ {
+  "id": "B04",
+  "kat": "Batas",
+  "input": "6 kecelakaan, hanya 3 unit cocok",
+  "status": "GAGAL",
+  "actual": "DFS: program berhenti: TypeError: 'NoneType' object is not iterable ; BF: program berhenti: TypeError: 'NoneType' object is not iterable",
+  "harap": 34200
+ },
+ {
+  "id": "B05",
+  "kat": "Batas",
+  "input": "8 laporan (batas brute force)",
+  "status": "GAGAL",
+  "actual": "DFS: program berhenti: TypeError: 'NoneType' object is not iterable ; BF: program berhenti: TypeError: 'NoneType' object is not iterable",
+  "harap": 13295
+ },
+ {
+  "id": "B06",
+  "kat": "Batas",
+  "input": "12 laporan (batas DFS)",
+  "status": "GAGAL",
+  "actual": "DFS: program berhenti: TypeError: 'NoneType' object is not iterable",
+  "harap": 39085
+ },
+ {
+  "id": "I01",
+  "kat": "Tidak valid",
+  "input": "kategori 'tabrakan', lalu valid",
+  "status": "GAGAL",
+  "actual": "DFS: program berhenti: KeyError: 'tabrakan' ; BF: program berhenti: KeyError: 'tabrakan'",
+  "harap": 15
+ },
+ {
+  "id": "I02",
+  "kat": "Tidak valid",
+  "input": "hanya dua bagian, lalu valid",
+  "status": "LULUS",
+  "actual": "DFS: biaya 15; unit R01 ; BF: biaya 15; unit R01",
+  "harap": 15
+ },
+ {
+  "id": "I03",
+  "kat": "Tidak valid",
+  "input": "KM negatif -5, lalu valid",
+  "status": "GAGAL",
+  "actual": "DFS: program berhenti: KeyError: ('A', -50) ; BF: program berhenti: KeyError: ('A', -50)",
+  "harap": 15
+ },
+ {
+  "id": "I04",
+  "kat": "Tidak valid",
+  "input": "baris kosong di awal, lalu valid",
+  "status": "LULUS",
+  "actual": "DFS: biaya 15; unit R01 ; BF: biaya 15; unit R01",
+  "harap": 15
+ },
+ {
+  "id": "I05",
+  "kat": "Tidak valid",
+  "input": "KM 'inf', lalu valid",
+  "status": "GAGAL",
+  "actual": "DFS: program berhenti: OverflowError: cannot convert float infinity to integer ; BF: program berhenti: OverflowError: cannot convert float infinity to integer",
+  "harap": 15
+ },
+ {
+  "id": "I06",
+  "kat": "Tidak valid",
+  "input": "KM '16+5' (meter 1 digit), lalu valid",
+  "status": "GAGAL",
+  "actual": "DFS: pesan tidak valid 0x (harapan 1x) ; BF: pesan tidak valid 0x (harapan 1x)",
+  "harap": 15
+ },
+ {
+  "id": "I07",
+  "kat": "Tidak valid",
+  "input": "jalur 'C', lalu valid",
+  "status": "GAGAL",
+  "actual": "DFS: program berhenti: KeyError: ('C', 160) ; BF: program berhenti: KeyError: ('C', 160)",
+  "harap": 15
+ },
+ {
+  "id": "F01",
+  "kat": "Format",
+  "input": "'kecelakaan 16+000 A'",
+  "status": "LULUS",
+  "actual": "DFS: biaya 15; unit R01 ; BF: biaya 15; unit R01",
+  "harap": 15
+ },
+ {
+  "id": "F02",
+  "kat": "Format",
+  "input": "'KECELAKAAN KM 16+500 b'",
+  "status": "GAGAL",
+  "actual": "DFS: biaya 75, harapan 1425 ; BF: biaya 75, harapan 1425",
+  "harap": 1425
+ },
+ {
+  "id": "F03",
+  "kat": "Format",
+  "input": "'mogok 22,5 A' (koma)",
+  "status": "LULUS",
+  "actual": "DFS: biaya 125; unit G02 ; BF: biaya 125; unit G02",
+  "harap": 125
+ },
+ {
+  "id": "F04",
+  "kat": "Format",
+  "input": "'mogok 22.5 A' (titik)",
+  "status": "LULUS",
+  "actual": "DFS: biaya 125; unit G02 ; BF: biaya 125; unit G02",
+  "harap": 125
+ },
+ {
+  "id": "F05",
+  "kat": "Format",
+  "input": "'gangguan 16 a' (KM bulat)",
+  "status": "LULUS",
+  "actual": "DFS: biaya 10; unit R01 ; BF: biaya 10; unit R01",
+  "harap": 10
+ },
+ {
+  "id": "F06",
+  "kat": "Format",
+  "input": "'mogok km22+500 A' (tanpa spasi)",
+  "status": "LULUS",
+  "actual": "DFS: biaya 125; unit G02 ; BF: biaya 125; unit G02",
+  "harap": 125
+ },
+ {
+  "id": "E01",
+  "kat": "Edge case",
+  "input": "katalog hanya derek, ada kecelakaan",
+  "status": "GAGAL",
+  "actual": "DFS: program berhenti: TypeError: 'NoneType' object is not iterable ; BF: program berhenti: TypeError: 'NoneType' object is not iterable",
+  "harap": 10800
+ },
+ {
+  "id": "E02",
+  "kat": "Edge case",
+  "input": "unit di jalur lawan lebih dekat secara KM",
+  "status": "LULUS",
+  "actual": "DFS: biaya 600; unit X2 ; BF: biaya 600; unit X2",
+  "harap": 600
+ },
+ {
+  "id": "E03",
+  "kat": "Edge case",
+  "input": "laporan tepat di titik putar balik KM 24",
+  "status": "LULUS",
+  "actual": "DFS: biaya 200; unit 212 ; BF: biaya 200; unit 212",
+  "harap": 200
+ },
+ {
+  "id": "K01",
+  "kat": "Known-answer",
+  "input": "skenario A, hitung manual = 3445",
+  "status": "GAGAL",
+  "actual": "DFS: biaya 1620, harapan 3445 ; BF: biaya 1620, harapan 3445",
+  "harap": 3445
+ },
+ {
+  "id": "K02",
+  "kat": "Known-answer",
+  "input": "212 ke KM 30+000 B lewat 2 putar balik = 1830",
+  "status": "GAGAL",
+  "actual": "DFS: biaya 600, harapan 1830 ; BF: biaya 600, harapan 1830",
+  "harap": 1830
+ },
+ {
+  "id": "R01",
+  "kat": "Regression",
+  "input": "BUG-A: unit B KM 12 ke laporan B KM 14 (tidak boleh lawan arah)",
+  "status": "GAGAL",
+  "actual": "DFS: biaya 300, harapan 2130 ; BF: biaya 300, harapan 2130",
+  "harap": 2130
+ },
+ {
+  "id": "R02",
+  "kat": "Regression",
+  "input": "BUG-B: 2 kecelakaan, katalog 1 patroli",
+  "status": "GAGAL",
+  "actual": "DFS: program berhenti: TypeError: 'NoneType' object is not iterable ; BF: program berhenti: TypeError: 'NoneType' object is not iterable",
+  "harap": 10800
+ },
+ {
+  "id": "R03",
+  "kat": "Regression",
+  "input": "BUG-C: KM 'inf' dan kategori 'tabrakan', lalu valid",
+  "status": "GAGAL",
+  "actual": "DFS: program berhenti: OverflowError: cannot convert float infinity to integer ; BF: program berhenti: OverflowError: cannot convert float infinity to integer",
+  "harap": 0
+ },
+ {
+  "id": "V01",
+  "kat": "Verifikasi",
+  "input": "200 skenario acak: biaya DFS = brute force = referensi",
+  "status": "GAGAL",
+  "actual": "173 ketidakcocokan",
+  "harap": 0
+ },
+ {
+  "id": "V02",
+  "kat": "Verifikasi",
+  "input": "300 pasangan titik: jarak BFS = Dijkstra referensi",
+  "status": "GAGAL",
+  "actual": "194 ketidakcocokan",
+  "harap": 0
+ }
+]

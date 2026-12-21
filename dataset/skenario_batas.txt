@@ -1,0 +1,12 @@
+tabrakan 16+000 A
+kecelakaan inf A
+kecelakaan 40+001 A
+kecelakaan 16+000 C
+kecelakaan 10+000 A
+kecelakaan 14+000 B
+kecelakaan 18+000 A
+kecelakaan 22+000 B
+kecelakaan 26+000 A
+kecelakaan 30+000 B
+mogok 36+000 A
+

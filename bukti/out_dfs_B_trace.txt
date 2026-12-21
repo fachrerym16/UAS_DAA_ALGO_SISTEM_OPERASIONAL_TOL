@@ -1,0 +1,34 @@
+=== KATALOG UNIT PENANGANAN (data sintetis) ===
+Kode  Jenis         Posisi  Jalur
+211   patroli    KM 12+000      A
+212   patroli    KM 26+000      B
+G01   derek       KM 8+000      B
+G02   derek      KM 20+000      A
+G03   derek      KM 33+000      A
+R01   rescue     KM 16+000      B
+Titik putar balik: KM 0, 8, 16, 24, 32, 40
+
+Masukkan laporan kejadian, satu per baris: kategori KM jalur
+  kategori: kecelakaan / mogok / gangguan; contoh: kecelakaan 16+000 A
+  baris kosong = selesai
+
+Laporan 1: mogok 14+000 A
+Laporan 2: kecelakaan 22+000 A
+Laporan 3: gangguan 30+000 B
+Laporan 4: 
+TRACE DFS (dicetak setiap ditemukan solusi yang lebih murah)
+  simpul ke-4     solusi lebih baik: biaya 2235   [211, R01, 212]
+  selesai: 46 simpul dikunjungi, 35 cabang dipangkas
+
+
+=== REKOMENDASI (BFS + DFS) untuk 3 laporan ===
+Penugasan yang disarankan:
+  L1 mogok      KM 14+000  jalur A -> 211 patroli  dari KM 12+000 jalur A, response 01:40
+  L2 kecelakaan KM 22+000  jalur A -> R01 rescue   dari KM 16+000 jalur B, response 05:05
+  L3 gangguan   KM 30+000  jalur B -> 212 patroli  dari KM 26+000 jalur B, response 10:10
+  Dilayani         : 3 dari 3 laporan
+  Total response   : 16:55
+  Response terlama : 10:10
+  Total biaya      : 2235
+  (Biaya = response time dalam detik x bobot; laporan antre dihitung 3600 detik x bobot.)
+  Simpul DFS       : 46 dikunjungi, 35 dipangkas

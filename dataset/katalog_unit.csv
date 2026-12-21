@@ -1,0 +1,7 @@
+kode,jenis,posisi_km,jalur
+211,patroli,12+000,A
+212,patroli,26+000,B
+G01,derek,8+000,B
+G02,derek,20+000,A
+G03,derek,33+000,A
+R01,rescue,16+000,B

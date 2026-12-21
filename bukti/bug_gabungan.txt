@@ -1,0 +1,20 @@
+# BUG-A: python tol_dfs.py --rute (laporan kecelakaan 30+000 B)
+Laporan 1: kecelakaan 30+000 B
+  L1 kecelakaan KM 30+000  jalur B -> 212 patroli  dari KM 26+000 jalur B, response 03:20
+       rute: B KM 26+000 > B KM 30+000
+  Total biaya      : 600
+
+# BUG-B: 4 kecelakaan, hanya 3 unit cocok
+Laporan 1: kecelakaan 10+000 A
+Laporan 2: kecelakaan 14+000 B
+Laporan 3: kecelakaan 18+000 A
+Laporan 4: kecelakaan 22+000 B
+TypeError: 'NoneType' object is not iterable
+
+# BUG-C: KM inf
+Laporan 1: kecelakaan inf A
+OverflowError: cannot convert float infinity to integer
+
+# BUG-C: kategori tabrakan
+Laporan 1: tabrakan 16+000 A
+KeyError: 'tabrakan'

@@ -1,0 +1,5 @@
+kecelakaan 14+000 A
+mogok 18+000 B
+gangguan 24+000 A
+kecelakaan 30+000 B
+

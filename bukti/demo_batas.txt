@@ -1,0 +1,46 @@
+=== KATALOG UNIT PENANGANAN (data sintetis) ===
+Kode  Jenis         Posisi  Jalur
+211   patroli    KM 12+000      A
+212   patroli    KM 26+000      B
+G01   derek       KM 8+000      B
+G02   derek      KM 20+000      A
+G03   derek      KM 33+000      A
+R01   rescue     KM 16+000      B
+Titik putar balik: KM 0, 8, 16, 24, 32, 40
+
+Masukkan laporan kejadian, satu per baris: kategori KM jalur
+  kategori: kecelakaan / mogok / gangguan; contoh: kecelakaan 16+000 A
+  baris kosong = selesai
+
+Laporan 1: tabrakan 16+000 A
+  Input tidak valid. Contoh: kecelakaan 16+000 A, mogok 22,5 B (KM 0 sampai 40).
+Laporan 1: kecelakaan inf A
+  Input tidak valid. Contoh: kecelakaan 16+000 A, mogok 22,5 B (KM 0 sampai 40).
+Laporan 1: kecelakaan 40+001 A
+  Input tidak valid. Contoh: kecelakaan 16+000 A, mogok 22,5 B (KM 0 sampai 40).
+Laporan 1: kecelakaan 16+000 C
+  Input tidak valid. Contoh: kecelakaan 16+000 A, mogok 22,5 B (KM 0 sampai 40).
+Laporan 1: kecelakaan 10+000 A
+Laporan 2: kecelakaan 14+000 B
+Laporan 3: kecelakaan 18+000 A
+Laporan 4: kecelakaan 22+000 B
+Laporan 5: kecelakaan 26+000 A
+Laporan 6: kecelakaan 30+000 B
+Laporan 7: mogok 36+000 A
+Laporan 8: 
+
+=== REKOMENDASI (BFS + DFS) untuk 7 laporan ===
+Penugasan yang disarankan:
+  L1 kecelakaan KM 10+000  jalur A -> ANTRE (belum ada unit bebas yang cocok)
+  L2 kecelakaan KM 14+000  jalur B -> R01 rescue   dari KM 16+000 jalur B, response 01:40
+  L3 kecelakaan KM 18+000  jalur A -> 211 patroli  dari KM 12+000 jalur A, response 05:00
+  L4 kecelakaan KM 22+000  jalur B -> 212 patroli  dari KM 26+000 jalur B, response 03:20
+  L5 kecelakaan KM 26+000  jalur A -> ANTRE (belum ada unit bebas yang cocok)
+  L6 kecelakaan KM 30+000  jalur B -> ANTRE (belum ada unit bebas yang cocok)
+  L7 mogok      KM 36+000  jalur A -> G03 derek    dari KM 33+000 jalur A, response 02:30
+  Dilayani         : 4 dari 7 laporan
+  Total response   : 12:30
+  Response terlama : 05:00
+  Total biaya      : 34350
+  (Biaya = response time dalam detik x bobot; laporan antre dihitung 3600 detik x bobot.)
+  Simpul DFS       : 402 dikunjungi, 184 dipangkas
